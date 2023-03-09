@@ -1,6 +1,7 @@
-LF APAC Evangelist Metaverse SIG
+# LF APAC Evangelist Metaverse SIG
 
 Participatent:
+
 - Rich Zhao
 - 程阳
 - bingfeng
